@@ -3,6 +3,30 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+
+  /* Login — Colors */
+  --color-bg-primary: #00101a;
+  --color-bg-header: rgba(11, 15, 18, 0.8);
+  --color-border-divider: #2e3940;
+  --color-cta-yellow: #ffea9e;
+  --color-text-primary: #ffffff;
+  --color-text-on-yellow: #00101a;
+
+  /* Login — Spacing */
+  --spacing-page-x: 144px;
+  --spacing-footer-x: 90px;
+  --spacing-header-y: 12px;
+  --spacing-cover-y: 96px;
+  --spacing-cover-gap: 120px;
+  --spacing-btn-px: 24px;
+  --spacing-btn-py: 16px;
+
+  /* Login — Border Radius */
+  --radius-btn: 8px;
+  --radius-lang-btn: 4px;
+
+  /* Login — Borders */
+  --border-footer: 1px solid #2e3940;
 }
 
 @theme inline {
@@ -10,6 +34,8 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --font-montserrat: var(--font-montserrat);
+  --font-montserrat-alt: var(--font-montserrat-alt);
 }
 
 @media (prefers-color-scheme: dark) {
